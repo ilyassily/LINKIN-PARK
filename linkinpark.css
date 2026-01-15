@@ -1,0 +1,122 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f2f2f2;
+}
+
+header {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    width: 40%;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+.link {
+    color: yellow;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+section p {
+    text-align: center;
+    font-size: 18px;
+    color: #000000;
+}
+
+audio {
+    display: block;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 25px;
+    background: white;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.imagenes {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.imagenes figure {
+    width: 250px;
+    text-align: center;
+}
+
+.imagenes img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.listas {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: black;
+    color: white;
+}
+
+.videos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.videos iframe {
+    width: 300px;
+    height: 180px;
+}
+
+iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
